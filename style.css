@@ -1,0 +1,52 @@
+h1{
+
+    color: pink;
+    font-size: 50px;
+    
+}
+
+body{
+    background-color: black;
+}
+
+p{
+    color: white;
+    font-size: 20px;
+     position: relative;
+    margin-left: 200px;
+
+}
+
+.button {
+    width: 100px;
+    height: 50px;
+    color: rgb(0, 0, 0);
+    background-color: pink;
+    font-size: 20px;
+    border-radius: 10%;
+    position: relative;
+    margin-left: 200px;
+    margin-right: auto;
+
+}
+
+.button:hover {
+    background-color: rgb(255, 255, 255);
+    color: black;
+    width: 100px;
+    height: 60px;
+    border-radius: 10%;
+    font-size: 20px;
+    transform: scale(1.2);
+    transition: all 0.3s ease-in-out;
+
+}
+
+#h1 {
+  animation: animate 20s;
+}
+
+@keyframes animate {
+  from { transform: translateX(0); }
+  to { transform: translateX(100px); }
+}
